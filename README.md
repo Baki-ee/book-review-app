@@ -148,6 +148,3 @@ bookstore/
 **Database:** SQLite
 
 ---
-
-Would you like me to make this into a **formatted README.md file** (so you can directly add it to GitHub or VS Code)?
-I can generate it and send you a downloadable `.md` or `.pdf` version.
